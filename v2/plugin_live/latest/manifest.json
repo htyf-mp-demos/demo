@@ -10,14 +10,14 @@
       "version": "0.88.2",
       "nativeModule": false
     },
-    "react-native": {
-      "name": "react-native",
-      "version": "0.88.2",
-      "nativeModule": true
-    },
     "@callstack/repack": {
       "name": "@callstack/repack",
       "version": "5.5.0",
+      "nativeModule": true
+    },
+    "react-native": {
+      "name": "react-native",
+      "version": "0.88.2",
       "nativeModule": true
     },
     "react": {
@@ -30,14 +30,14 @@
       "version": "7.29.7",
       "nativeModule": false
     },
-    "react-native-safe-area-context": {
-      "name": "react-native-safe-area-context",
-      "version": "5.11.1",
-      "nativeModule": true
-    },
     "@htyf-mp/rn-sdk": {
       "name": "@htyf-mp/rn-sdk",
       "version": "0.0.3",
+      "nativeModule": false
+    },
+    "@module-federation/webpack-bundler-runtime": {
+      "name": "@module-federation/webpack-bundler-runtime",
+      "version": "0.19.1",
       "nativeModule": false
     },
     "@react-navigation/native": {
@@ -45,10 +45,10 @@
       "version": "7.5.2",
       "nativeModule": false
     },
-    "@module-federation/webpack-bundler-runtime": {
-      "name": "@module-federation/webpack-bundler-runtime",
-      "version": "0.19.1",
-      "nativeModule": false
+    "react-native-safe-area-context": {
+      "name": "react-native-safe-area-context",
+      "version": "5.11.1",
+      "nativeModule": true
     },
     "events": {
       "name": "events",
@@ -70,9 +70,9 @@
       "version": "2.3.6",
       "nativeModule": false
     },
-    "md5": {
-      "name": "md5",
-      "version": "2.3.0",
+    "axios": {
+      "name": "axios",
+      "version": "1.15.0",
       "nativeModule": false
     },
     "invariant": {
@@ -105,19 +105,9 @@
       "version": "1.1.0",
       "nativeModule": false
     },
-    "axios": {
-      "name": "axios",
-      "version": "1.15.0",
-      "nativeModule": false
-    },
-    "@react-navigation/stack": {
-      "name": "@react-navigation/stack",
-      "version": "7.12.2",
-      "nativeModule": false
-    },
-    "memoize-one": {
-      "name": "memoize-one",
-      "version": "5.2.1",
+    "md5": {
+      "name": "md5",
+      "version": "2.3.0",
       "nativeModule": false
     },
     "@module-federation/runtime": {
@@ -125,14 +115,19 @@
       "version": "0.19.1",
       "nativeModule": false
     },
+    "@react-navigation/stack": {
+      "name": "@react-navigation/stack",
+      "version": "7.12.2",
+      "nativeModule": false
+    },
     "nullthrows": {
       "name": "nullthrows",
       "version": "1.1.1",
       "nativeModule": false
     },
-    "regenerator-runtime": {
-      "name": "regenerator-runtime",
-      "version": "0.13.11",
+    "memoize-one": {
+      "name": "memoize-one",
+      "version": "5.2.1",
       "nativeModule": false
     },
     "@react-navigation/core": {
@@ -150,9 +145,19 @@
       "version": "0.88.2",
       "nativeModule": false
     },
+    "regenerator-runtime": {
+      "name": "regenerator-runtime",
+      "version": "0.13.11",
+      "nativeModule": false
+    },
     "use-latest-callback": {
       "name": "use-latest-callback",
       "version": "0.2.6",
+      "nativeModule": false
+    },
+    "http-status-codes": {
+      "name": "http-status-codes",
+      "version": "2.3.0",
       "nativeModule": false
     },
     "crypt": {
@@ -170,24 +175,14 @@
       "version": "0.0.2",
       "nativeModule": false
     },
-    "promise": {
-      "name": "promise",
-      "version": "8.3.0",
-      "nativeModule": false
-    },
-    "http-status-codes": {
-      "name": "http-status-codes",
-      "version": "2.3.0",
-      "nativeModule": false
-    },
-    "react-native-nitro-http-server": {
-      "name": "react-native-nitro-http-server",
-      "version": "1.11.0",
-      "nativeModule": true
-    },
     "brotli": {
       "name": "brotli",
       "version": "2.1.0",
+      "nativeModule": false
+    },
+    "url-parse": {
+      "name": "url-parse",
+      "version": "1.5.10",
       "nativeModule": false
     },
     "react-native-nitro-unzip": {
@@ -195,19 +190,29 @@
       "version": "0.6.0",
       "nativeModule": true
     },
+    "react-native-localize": {
+      "name": "react-native-localize",
+      "version": "3.8.1",
+      "nativeModule": true
+    },
     "react-native-image-picker": {
       "name": "react-native-image-picker",
       "version": "8.3.0",
       "nativeModule": true
     },
-    "@react-native-community/netinfo": {
-      "name": "@react-native-community/netinfo",
-      "version": "12.0.1",
+    "react-native-nitro-http-server": {
+      "name": "react-native-nitro-http-server",
+      "version": "1.11.0",
       "nativeModule": true
     },
     "@react-native-camera-roll/camera-roll": {
       "name": "@react-native-camera-roll/camera-roll",
       "version": "7.10.2",
+      "nativeModule": true
+    },
+    "@react-native-community/netinfo": {
+      "name": "@react-native-community/netinfo",
+      "version": "12.0.1",
       "nativeModule": true
     },
     "@react-native-clipboard/clipboard": {
@@ -220,49 +225,29 @@
       "version": "2.0.0",
       "nativeModule": true
     },
-    "base64-js": {
-      "name": "base64-js",
-      "version": "1.5.1",
-      "nativeModule": false
-    },
-    "whatwg-fetch": {
-      "name": "whatwg-fetch",
-      "version": "3.6.20",
-      "nativeModule": false
-    },
     "fast-deep-equal": {
       "name": "fast-deep-equal",
       "version": "3.1.3",
       "nativeModule": false
-    },
-    "react-native-localize": {
-      "name": "react-native-localize",
-      "version": "3.8.1",
-      "nativeModule": true
     },
     "react-native-nitro-haptics": {
       "name": "react-native-nitro-haptics",
       "version": "0.2.3",
       "nativeModule": true
     },
-    "@react-native/normalize-colors": {
-      "name": "@react-native/normalize-colors",
-      "version": "0.88.2",
-      "nativeModule": false
-    },
-    "url-parse": {
-      "name": "url-parse",
-      "version": "1.5.10",
-      "nativeModule": false
-    },
     "pako": {
       "name": "pako",
       "version": "3.0.3",
       "nativeModule": false
     },
-    "@module-federation/error-codes": {
-      "name": "@module-federation/error-codes",
-      "version": "0.19.1",
+    "promise": {
+      "name": "promise",
+      "version": "8.3.0",
+      "nativeModule": false
+    },
+    "buffer": {
+      "name": "buffer",
+      "version": "6.0.3",
       "nativeModule": false
     },
     "@module-federation/runtime-core": {
@@ -270,24 +255,29 @@
       "version": "0.19.1",
       "nativeModule": false
     },
+    "@module-federation/error-codes": {
+      "name": "@module-federation/error-codes",
+      "version": "0.19.1",
+      "nativeModule": false
+    },
+    "base64-js": {
+      "name": "base64-js",
+      "version": "1.5.1",
+      "nativeModule": false
+    },
     "react-native-vector-icons": {
       "name": "react-native-vector-icons",
       "version": "10.3.0",
       "nativeModule": true
-    },
-    "buffer": {
-      "name": "buffer",
-      "version": "6.0.3",
-      "nativeModule": false
     },
     "react-native-nitro-modules": {
       "name": "react-native-nitro-modules",
       "version": "0.37.2",
       "nativeModule": true
     },
-    "@react-navigation/elements": {
-      "name": "@react-navigation/elements",
-      "version": "2.9.46",
+    "@react-native/normalize-colors": {
+      "name": "@react-native/normalize-colors",
+      "version": "0.88.2",
       "nativeModule": false
     },
     "@react-navigation/routers": {
@@ -295,9 +285,24 @@
       "version": "7.6.6",
       "nativeModule": false
     },
-    "stacktrace-parser": {
-      "name": "stacktrace-parser",
-      "version": "0.1.11",
+    "whatwg-fetch": {
+      "name": "whatwg-fetch",
+      "version": "3.6.20",
+      "nativeModule": false
+    },
+    "@react-navigation/elements": {
+      "name": "@react-navigation/elements",
+      "version": "2.9.46",
+      "nativeModule": false
+    },
+    "lodash": {
+      "name": "lodash",
+      "version": "4.18.1",
+      "nativeModule": false
+    },
+    "delay": {
+      "name": "delay",
+      "version": "7.0.0",
       "nativeModule": false
     },
     "escape-string-regexp": {
@@ -310,14 +315,14 @@
       "version": "5.7.1",
       "nativeModule": true
     },
+    "react-native-quick-base64": {
+      "name": "react-native-quick-base64",
+      "version": "3.0.3",
+      "nativeModule": true
+    },
     "react-native-orientation-locker": {
       "name": "react-native-orientation-locker",
       "version": "1.7.0",
-      "nativeModule": true
-    },
-    "react-native-volume-manager": {
-      "name": "react-native-volume-manager",
-      "version": "2.2.0",
       "nativeModule": true
     },
     "react-native-ble-manager": {
@@ -325,14 +330,9 @@
       "version": "14.1.0",
       "nativeModule": true
     },
-    "lodash": {
-      "name": "lodash",
-      "version": "4.18.1",
-      "nativeModule": false
-    },
-    "react-native-quick-base64": {
-      "name": "react-native-quick-base64",
-      "version": "3.0.3",
+    "react-native-volume-manager": {
+      "name": "react-native-volume-manager",
+      "version": "2.2.0",
       "nativeModule": true
     },
     "@react-native-documents/picker": {
@@ -340,9 +340,9 @@
       "version": "12.1.0",
       "nativeModule": true
     },
-    "@react-navigation/bottom-tabs": {
-      "name": "@react-navigation/bottom-tabs",
-      "version": "7.15.9",
+    "@gorhom/bottom-sheet": {
+      "name": "@gorhom/bottom-sheet",
+      "version": "5.2.14",
       "nativeModule": false
     },
     "react-native-quick-crypto": {
@@ -350,19 +350,14 @@
       "version": "1.1.10",
       "nativeModule": true
     },
-    "delay": {
-      "name": "delay",
-      "version": "7.0.0",
-      "nativeModule": false
-    },
     "react-native-gesture-handler": {
       "name": "react-native-gesture-handler",
       "version": "3.5.1",
       "nativeModule": true
     },
-    "@gorhom/bottom-sheet": {
-      "name": "@gorhom/bottom-sheet",
-      "version": "5.2.14",
+    "requires-port": {
+      "name": "requires-port",
+      "version": "1.0.0",
       "nativeModule": false
     },
     "querystringify": {
@@ -370,9 +365,19 @@
       "version": "2.2.0",
       "nativeModule": false
     },
-    "requires-port": {
-      "name": "requires-port",
-      "version": "1.0.0",
+    "@react-navigation/bottom-tabs": {
+      "name": "@react-navigation/bottom-tabs",
+      "version": "7.15.9",
+      "nativeModule": false
+    },
+    "scheduler": {
+      "name": "scheduler",
+      "version": "0.28.0",
+      "nativeModule": false
+    },
+    "stacktrace-parser": {
+      "name": "stacktrace-parser",
+      "version": "0.1.11",
       "nativeModule": false
     },
     "qrcode": {
@@ -380,34 +385,19 @@
       "version": "1.5.4",
       "nativeModule": false
     },
-    "@microsoft/signalr": {
-      "name": "@microsoft/signalr",
-      "version": "10.0.11",
-      "nativeModule": false
+    "react-native-svg": {
+      "name": "react-native-svg",
+      "version": "15.16.2",
+      "nativeModule": true
     },
     "date-fns": {
       "name": "date-fns",
       "version": "4.1.0",
       "nativeModule": false
     },
-    "react-native-svg": {
-      "name": "react-native-svg",
-      "version": "15.16.2",
-      "nativeModule": true
-    },
-    "react-native-nitro-rtmp-publisher": {
-      "name": "react-native-nitro-rtmp-publisher",
-      "version": "2.0.4",
-      "nativeModule": true
-    },
-    "react-native-image-code-scanner": {
-      "name": "react-native-image-code-scanner",
-      "version": "1.2.0",
-      "nativeModule": true
-    },
-    "scheduler": {
-      "name": "scheduler",
-      "version": "0.28.0",
+    "@microsoft/signalr": {
+      "name": "@microsoft/signalr",
+      "version": "10.0.11",
       "nativeModule": false
     },
     "ieee754": {
@@ -415,14 +405,19 @@
       "version": "1.2.1",
       "nativeModule": false
     },
+    "react-native-image-code-scanner": {
+      "name": "react-native-image-code-scanner",
+      "version": "1.2.0",
+      "nativeModule": true
+    },
+    "react-native-nitro-rtmp-publisher": {
+      "name": "react-native-nitro-rtmp-publisher",
+      "version": "2.0.4",
+      "nativeModule": true
+    },
     "nitro-core": {
       "name": "nitro-core",
       "version": "0.37.2",
-      "nativeModule": false
-    },
-    "color": {
-      "name": "color",
-      "version": "4.2.3",
       "nativeModule": false
     },
     "unlimited-timeout": {
@@ -435,14 +430,19 @@
       "version": "3.1.0",
       "nativeModule": false
     },
-    "react-native-linear-gradient": {
-      "name": "react-native-linear-gradient",
-      "version": "2.8.3",
-      "nativeModule": true
+    "nanoid": {
+      "name": "nanoid",
+      "version": "3.3.20",
+      "nativeModule": false
     },
     "react-native-vlc-media-player": {
       "name": "react-native-vlc-media-player",
       "version": "1.0.98",
+      "nativeModule": true
+    },
+    "react-native-linear-gradient": {
+      "name": "react-native-linear-gradient",
+      "version": "2.8.3",
       "nativeModule": true
     },
     "use-sync-external-store": {
@@ -450,19 +450,14 @@
       "version": "1.7.0",
       "nativeModule": false
     },
-    "prop-types": {
-      "name": "prop-types",
-      "version": "15.8.1",
-      "nativeModule": false
-    },
-    "nanoid": {
-      "name": "nanoid",
-      "version": "3.3.20",
-      "nativeModule": false
-    },
     "@craftzdog/react-native-buffer": {
       "name": "@craftzdog/react-native-buffer",
       "version": "6.1.3",
+      "nativeModule": false
+    },
+    "color": {
+      "name": "color",
+      "version": "4.2.3",
       "nativeModule": false
     },
     "fflate": {
@@ -470,14 +465,9 @@
       "version": "0.8.3",
       "nativeModule": false
     },
-    "lottie-react-native": {
-      "name": "lottie-react-native",
-      "version": "7.5.2",
-      "nativeModule": true
-    },
-    "react-native-fast-image": {
-      "name": "react-native-fast-image",
-      "version": "10.11.0",
+    "react-native-track-player": {
+      "name": "react-native-track-player",
+      "version": "5.0.0-alpha0-nightly-359af5a12d712d3b685530aed9b9625865a25d74",
       "nativeModule": true
     },
     "react-airplay": {
@@ -485,15 +475,25 @@
       "version": "2.0.2",
       "nativeModule": true
     },
-    "react-native-track-player": {
-      "name": "react-native-track-player",
-      "version": "5.0.0-alpha0-nightly-359af5a12d712d3b685530aed9b9625865a25d74",
+    "react-native-fast-image": {
+      "name": "react-native-fast-image",
+      "version": "10.11.0",
       "nativeModule": true
     },
     "react-native-screens": {
       "name": "react-native-screens",
       "version": "4.31.0",
       "nativeModule": true
+    },
+    "lottie-react-native": {
+      "name": "lottie-react-native",
+      "version": "7.5.2",
+      "nativeModule": true
+    },
+    "prop-types": {
+      "name": "prop-types",
+      "version": "15.8.1",
+      "nativeModule": false
     },
     "react-native-url-polyfill": {
       "name": "react-native-url-polyfill",
@@ -510,21 +510,6 @@
       "version": "3.0.0",
       "nativeModule": false
     },
-    "color-convert": {
-      "name": "color-convert",
-      "version": "2.0.1",
-      "nativeModule": false
-    },
-    "color-string": {
-      "name": "color-string",
-      "version": "1.9.1",
-      "nativeModule": false
-    },
-    "util": {
-      "name": "util",
-      "version": "0.12.5",
-      "nativeModule": false
-    },
     "safe-buffer": {
       "name": "safe-buffer",
       "version": "5.2.1",
@@ -535,19 +520,19 @@
       "version": "1.4.0",
       "nativeModule": false
     },
-    "dijkstrajs": {
-      "name": "dijkstrajs",
-      "version": "1.0.3",
+    "util": {
+      "name": "util",
+      "version": "0.12.5",
       "nativeModule": false
-    },
-    "react-native-worklets": {
-      "name": "react-native-worklets",
-      "version": "0.14.1",
-      "nativeModule": true
     },
     "react-native-camera-kit": {
       "name": "react-native-camera-kit",
       "version": "18.0.1",
+      "nativeModule": true
+    },
+    "react-native-worklets": {
+      "name": "react-native-worklets",
+      "version": "0.14.1",
       "nativeModule": true
     },
     "react-native-reanimated": {
@@ -555,9 +540,19 @@
       "version": "4.8.1",
       "nativeModule": true
     },
-    "use-immer": {
-      "name": "use-immer",
-      "version": "0.11.0",
+    "dijkstrajs": {
+      "name": "dijkstrajs",
+      "version": "1.0.3",
+      "nativeModule": false
+    },
+    "color-string": {
+      "name": "color-string",
+      "version": "1.9.1",
+      "nativeModule": false
+    },
+    "color-convert": {
+      "name": "color-convert",
+      "version": "2.0.1",
       "nativeModule": false
     },
     "@react-native-community/hooks": {
@@ -565,19 +560,9 @@
       "version": "100.1.0",
       "nativeModule": false
     },
-    "color-name": {
-      "name": "color-name",
-      "version": "1.1.4",
-      "nativeModule": false
-    },
-    "inherits": {
-      "name": "inherits",
-      "version": "2.0.4",
-      "nativeModule": false
-    },
-    "simple-swizzle": {
-      "name": "simple-swizzle",
-      "version": "0.2.4",
+    "use-immer": {
+      "name": "use-immer",
+      "version": "0.11.0",
       "nativeModule": false
     },
     "@shopify/flash-list": {
@@ -585,15 +570,20 @@
       "version": "2.3.3",
       "nativeModule": false
     },
-    "@react-native-masked-view/masked-view": {
-      "name": "@react-native-masked-view/masked-view",
-      "version": "0.3.2",
-      "nativeModule": true
-    },
     "@gorhom/portal": {
       "name": "@gorhom/portal",
       "version": "1.0.14",
       "nativeModule": false
+    },
+    "inherits": {
+      "name": "inherits",
+      "version": "2.0.4",
+      "nativeModule": false
+    },
+    "@react-native-masked-view/masked-view": {
+      "name": "@react-native-masked-view/masked-view",
+      "version": "0.3.2",
+      "nativeModule": true
     },
     "react-native-video": {
       "name": "react-native-video",
@@ -605,9 +595,24 @@
       "version": "0.1.1",
       "nativeModule": false
     },
-    "which-typed-array": {
-      "name": "which-typed-array",
-      "version": "1.1.24",
+    "color-name": {
+      "name": "color-name",
+      "version": "1.1.4",
+      "nativeModule": false
+    },
+    "immer": {
+      "name": "immer",
+      "version": "11.2.9",
+      "nativeModule": false
+    },
+    "simple-swizzle": {
+      "name": "simple-swizzle",
+      "version": "0.2.4",
+      "nativeModule": false
+    },
+    "is-generator-function": {
+      "name": "is-generator-function",
+      "version": "1.1.2",
       "nativeModule": false
     },
     "is-typed-array": {
@@ -620,24 +625,19 @@
       "version": "1.2.0",
       "nativeModule": false
     },
-    "is-generator-function": {
-      "name": "is-generator-function",
-      "version": "1.1.2",
+    "which-typed-array": {
+      "name": "which-typed-array",
+      "version": "1.1.24",
       "nativeModule": false
-    },
-    "immer": {
-      "name": "immer",
-      "version": "11.2.9",
-      "nativeModule": false
-    },
-    "@react-native-community/slider": {
-      "name": "@react-native-community/slider",
-      "version": "5.2.2",
-      "nativeModule": true
     },
     "@react-native-segmented-control/segmented-control": {
       "name": "@react-native-segmented-control/segmented-control",
       "version": "2.8.0",
+      "nativeModule": true
+    },
+    "@react-native-community/slider": {
+      "name": "@react-native-community/slider",
+      "version": "5.2.2",
       "nativeModule": true
     },
     "process": {
@@ -645,9 +645,9 @@
       "version": "0.11.10",
       "nativeModule": false
     },
-    "has-tostringtag": {
-      "name": "has-tostringtag",
-      "version": "1.0.2",
+    "react-native-is-edge-to-edge": {
+      "name": "react-native-is-edge-to-edge",
+      "version": "1.3.1",
       "nativeModule": false
     },
     "react-freeze": {
@@ -655,9 +655,29 @@
       "version": "1.0.4",
       "nativeModule": false
     },
+    "has-tostringtag": {
+      "name": "has-tostringtag",
+      "version": "1.0.2",
+      "nativeModule": false
+    },
+    "get-proto": {
+      "name": "get-proto",
+      "version": "1.0.1",
+      "nativeModule": false
+    },
     "call-bound": {
       "name": "call-bound",
       "version": "1.0.4",
+      "nativeModule": false
+    },
+    "generator-function": {
+      "name": "generator-function",
+      "version": "2.0.1",
+      "nativeModule": false
+    },
+    "call-bind": {
+      "name": "call-bind",
+      "version": "1.0.9",
       "nativeModule": false
     },
     "gopd": {
@@ -670,24 +690,9 @@
       "version": "1.0.7",
       "nativeModule": false
     },
-    "call-bind": {
-      "name": "call-bind",
-      "version": "1.0.9",
-      "nativeModule": false
-    },
     "safe-regex-test": {
       "name": "safe-regex-test",
       "version": "1.1.0",
-      "nativeModule": false
-    },
-    "generator-function": {
-      "name": "generator-function",
-      "version": "2.0.1",
-      "nativeModule": false
-    },
-    "get-proto": {
-      "name": "get-proto",
-      "version": "1.0.1",
       "nativeModule": false
     },
     "for-each": {
@@ -695,24 +700,19 @@
       "version": "0.3.5",
       "nativeModule": false
     },
-    "react-native-is-edge-to-edge": {
-      "name": "react-native-is-edge-to-edge",
-      "version": "1.3.1",
-      "nativeModule": false
-    },
     "has-symbols": {
       "name": "has-symbols",
       "version": "1.1.0",
       "nativeModule": false
     },
-    "call-bind-apply-helpers": {
-      "name": "call-bind-apply-helpers",
-      "version": "1.0.2",
-      "nativeModule": false
-    },
     "dunder-proto": {
       "name": "dunder-proto",
       "version": "1.0.1",
+      "nativeModule": false
+    },
+    "call-bind-apply-helpers": {
+      "name": "call-bind-apply-helpers",
+      "version": "1.0.2",
       "nativeModule": false
     },
     "es-errors": {
@@ -725,14 +725,14 @@
       "version": "1.3.0",
       "nativeModule": false
     },
-    "es-define-property": {
-      "name": "es-define-property",
-      "version": "1.0.1",
-      "nativeModule": false
-    },
     "set-function-length": {
       "name": "set-function-length",
       "version": "1.2.2",
+      "nativeModule": false
+    },
+    "es-define-property": {
+      "name": "es-define-property",
+      "version": "1.0.1",
       "nativeModule": false
     },
     "possible-typed-array-names": {
@@ -755,6 +755,11 @@
       "version": "1.1.2",
       "nativeModule": false
     },
+    "semver": {
+      "name": "semver",
+      "version": "7.8.6",
+      "nativeModule": false
+    },
     "math-intrinsics": {
       "name": "math-intrinsics",
       "version": "1.1.0",
@@ -765,24 +770,19 @@
       "version": "1.1.2",
       "nativeModule": false
     },
-    "semver": {
-      "name": "semver",
-      "version": "7.8.6",
-      "nativeModule": false
-    },
     "hasown": {
       "name": "hasown",
       "version": "2.0.4",
       "nativeModule": false
     },
-    "define-data-property": {
-      "name": "define-data-property",
-      "version": "1.1.4",
-      "nativeModule": false
-    },
     "has-property-descriptors": {
       "name": "has-property-descriptors",
       "version": "1.0.2",
+      "nativeModule": false
+    },
+    "define-data-property": {
+      "name": "define-data-property",
+      "version": "1.1.4",
       "nativeModule": false
     },
     "ansi-styles": {

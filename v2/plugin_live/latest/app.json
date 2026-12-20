@@ -1,7 +1,7 @@
 {
   "type": "app",
   "entry": "./src/index.tsx",
-  "version": "1.0.146",
+  "version": "1.0.147",
   "name": "简单直播",
   "appid": "plugin_live",
   "rotate": "auto",
