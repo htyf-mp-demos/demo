@@ -6,6 +6,6 @@
   "version": "1.0.1",
   "engines": "2.0.0",
   "rotate": "portrait",
-  "appUrlConfig": "https://raw.githubusercontent.com/htyf-mp-community/demo/main/v2/game-breakout/latest/app.json",
-  "zipUrl": "https://raw.githubusercontent.com/htyf-mp-community/demo/main/v2/game-breakout/latest/dist.[PLATFORM].dgz"
+  "appUrlConfig": "https://raw.githubusercontent.com/htyf-mp-demos/demo/main/v2/game-breakout/latest/app.json",
+  "zipUrl": "https://raw.githubusercontent.com/htyf-mp-demos/demo/main/v2/game-breakout/latest/dist.[PLATFORM].dgz"
 }

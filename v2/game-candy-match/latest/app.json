@@ -6,7 +6,7 @@
   "appid": "htyfapp9d2987e045137d1f9418006b624733b1",
   "engines": "2.0.0",
   "rotate": "portrait",
-  "appUrlConfig": "https://raw.githubusercontent.com/htyf-mp-community/demo/main/v2/game-candy-match/latest/app.json",
-  "zipUrl": "https://raw.githubusercontent.com/htyf-mp-community/demo/main/v2/game-candy-match/latest/dist.[PLATFORM].dgz",
+  "appUrlConfig": "https://raw.githubusercontent.com/htyf-mp-demos/demo/main/v2/game-candy-match/latest/app.json",
+  "zipUrl": "https://raw.githubusercontent.com/htyf-mp-demos/demo/main/v2/game-candy-match/latest/dist.[PLATFORM].dgz",
   "projectname": "糖果消消乐"
 }

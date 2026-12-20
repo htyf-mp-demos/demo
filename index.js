@@ -2,7 +2,7 @@ const fs = require('fs');
 const path = require('path');
 const QRCode = require('qrcode');
 const pkg = require('./package.json')
-const rawUrl = `https://raw.githubusercontent.com/htyf-mp-community/demo/main/apps.json`
+const rawUrl = `https://raw.githubusercontent.com/htyf-mp-demos/demo/main/apps.json`
 
 // 处理单个 app.json 文件
 function processApp(appConfigPath, relativePath) {
@@ -11,8 +11,8 @@ function processApp(appConfigPath, relativePath) {
     const qrcodePath = path.join(path.dirname(appConfigPath), 'qrcode.png')
     
     QRCode.toFile(qrcodePath, url, {
-        margin: 1,
-        width: 256,
+        margin: 4,
+        scale: 6,
         color: {
             dark: '#000000FF',
             light: '#FFFFFFFF'
@@ -72,8 +72,8 @@ fs.readdir('.', { withFileTypes: true }, (err, files) => {
         })
 
     QRCode.toFile(path.join(__dirname, './public/qrcode.png'), rawUrl, {
-        margin: 1,
-        width: 256,
+        margin: 4,
+        scale: 6,
         color: {
             dark: '#000000FF',
             light: '#FFFFFFFF'

@@ -21,6 +21,6 @@
       }
     }
   },
-  "appUrlConfig": "https://raw.githubusercontent.com/htyf-mp-community/demo/main/v2/plugin_taro/latest/app.json",
-  "zipUrl": "https://raw.githubusercontent.com/htyf-mp-community/demo/main/v2/plugin_taro/latest/dist.[PLATFORM].dgz"
+  "appUrlConfig": "https://raw.githubusercontent.com/htyf-mp-demos/demo/main/v2/plugin_taro/latest/app.json",
+  "zipUrl": "https://raw.githubusercontent.com/htyf-mp-demos/demo/main/v2/plugin_taro/latest/dist.[PLATFORM].dgz"
 }

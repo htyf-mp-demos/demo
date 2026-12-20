@@ -5,8 +5,8 @@
   "name": "影视基地",
   "appid": "plugin_movie",
   "rotate": "portrait",
-  "appUrlConfig": "https://raw.githubusercontent.com/htyf-mp-community/demo/main/v2/plugin_movie/latest/app.json",
-  "zipUrl": "https://raw.githubusercontent.com/htyf-mp-community/demo/main/v2/plugin_movie/latest/dist.[PLATFORM].dgz",
+  "appUrlConfig": "https://raw.githubusercontent.com/htyf-mp-demos/demo/main/v2/plugin_movie/latest/app.json",
+  "zipUrl": "https://raw.githubusercontent.com/htyf-mp-demos/demo/main/v2/plugin_movie/latest/dist.[PLATFORM].dgz",
   "projectname": "动漫基地",
   "engines": "2.0.0"
 }
