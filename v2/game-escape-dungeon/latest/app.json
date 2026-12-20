@@ -1,11 +1,11 @@
 {
   "type": "game",
   "name": "逃出地下城",
-  "version": "1.0.199",
+  "version": "1.0.200",
   "appid": "htyfapp2063ea1283cd93f998c94f47431ce3de",
   "rotate": "portrait",
   "appUrlConfig": "https://raw.githubusercontent.com/htyf-mp-demos/demo/main/v2/game-escape-dungeon/latest/app.json",
-  "zipUrl": "https://github.com/htyf-mp-demos/demo/releases/download/game-escape-dungeon-v1.0.199/dist.[PLATFORM].dgz",
+  "zipUrl": "https://github.com/htyf-mp-demos/demo/releases/download/game-escape-dungeon-v1.0.200/dist.[PLATFORM].dgz",
   "projectname": "逃出地下城",
   "engines": "2.0.0"
 }
