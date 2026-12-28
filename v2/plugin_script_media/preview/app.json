@@ -1,0 +1,12 @@
+{
+  "type": "app",
+  "entry": "./src/index.tsx",
+  "version": "1.0.0",
+  "name": "脚本与媒体测试",
+  "appid": "htyfapp8ccc168f7acb0f3b0a3e86265838176c",
+  "rotate": "portrait",
+  "appUrlConfig": "https://raw.githubusercontent.com/htyf-mp-demos/demo/main/v2/plugin_script_media/preview/app.json",
+  "zipUrl": "https://raw.githubusercontent.com/htyf-mp-demos/demo/main/v2/plugin_script_media/preview/dist.[PLATFORM].dgz",
+  "projectname": "脚本与媒体测试",
+  "engines": "2.0.0"
+}
