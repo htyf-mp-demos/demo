@@ -1,7 +1,7 @@
 {
   "type": "app",
   "entry": "./src/index.tsx",
-  "version": "0.0.69",
+  "version": "0.0.70",
   "name": "MusicFree",
   "appid": "plugin_music",
   "rotate": "portrait",
